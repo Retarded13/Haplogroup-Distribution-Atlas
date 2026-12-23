@@ -1,0 +1,9 @@
+target/
+logs/
+.tools/
+*.part
+*.log
+release/HaploEarth/logs/
+.idea/
+.vscode/
+*.iml
